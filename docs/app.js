@@ -83,6 +83,26 @@ function versionLabel(v) {
   return 'Windows';
 }
 
+const DOWNLOAD_HOSTS = ['microsoft.com'];
+const AUTHOR_HOSTS = ['microsoft.com', 'github.com'];
+
+function safeHref(value, hosts) {
+  if (typeof value !== 'string') return null;
+  let url;
+  try { url = new URL(value); } catch (e) { return null; }
+  if (url.protocol !== 'https:') return null;
+  const host = url.hostname.toLowerCase();
+  if (!hosts.some(h => host === h || host.endsWith('.' + h))) return null;
+  return value;
+}
+
+function makeEl(tag, className, text) {
+  const el = document.createElement(tag);
+  if (className) el.className = className;
+  if (text !== undefined) el.textContent = text;
+  return el;
+}
+
 function renderCards() {
   const container = document.getElementById('cards-container');
   const oneHourAgo = Date.now() - 3600000;
@@ -99,30 +119,63 @@ function renderCards() {
   container.innerHTML = '';
 
   [...valid, ...expired].forEach(d => {
+    const v = d.version || {};
     const cls = d.is_valid ? 'valid' : 'expired';
     const countdown = formatCountdown(d.valid_until);
     const timerCls = timerClass(d.valid_until);
-
-    const card = document.createElement('div');
     const noTimer = d.is_valid && !countdown;
-    card.className = `card ${noTimer ? 'no-timer' : cls}`;
-    card.innerHTML = `
-      <div class="card-icon">💿</div>
-      <div class="card-info">
-        <div class="card-title">ISO-образ ${versionLabel(d.version)} (${d.version.build || '?'})</div>
-        <div class="card-meta">
-          <span>🔤 ${d.version.lang || '?'}</span>
-          <span>🖥 ${d.version.arch || '?'}</span>
-          <span>📦 ${formatSize(d.size_bytes) || '?'}</span>
-          <span>👤 ${d.author_url ? `<a href="${d.author_url}" target="_blank" rel="nofollow noopener">${d.author || '?'}</a>` : (d.author || '?')}</span>
-        </div>
-      </div>
-      <div class="card-timer ${timerCls}">${countdown ? `<span class="timer-countdown">${countdown}</span><br><span class="timer-msk">до ${formatMsk(d.valid_until)}</span><span class="timer-help" data-tip="Время до конца действия ссылки">?</span>` : (noTimer ? '' : 'истекла')}</div>
-      <a class="btn btn-download ${noTimer ? 'expired' : cls}" href="${noTimer ? '#' : (d.is_valid ? d.iso_url : '#')}"
-         ${noTimer || !d.is_valid ? '' : 'target="_blank" rel="noopener"'} ${d.is_valid && countdown ? 'onclick="ym(110712171,\'reachGoal\',\'download\')"' : ''}>
-        ${noTimer ? 'Истёк срок' : (d.is_valid ? 'Скачать' : 'Недоступна')}
-      </a>
-    `;
+    const downloadHref = d.is_valid ? safeHref(d.iso_url, DOWNLOAD_HOSTS) : null;
+
+    const card = makeEl('div', `card ${noTimer ? 'no-timer' : cls}`);
+    card.appendChild(makeEl('div', 'card-icon', '💿'));
+
+    const info = makeEl('div', 'card-info');
+    info.appendChild(makeEl('div', 'card-title',
+      `ISO-образ ${versionLabel(v)} (${v.build || '?'})`));
+
+    const meta = makeEl('div', 'card-meta');
+    meta.appendChild(makeEl('span', '', `🔤 ${v.lang || '?'}`));
+    meta.appendChild(makeEl('span', '', `🖥 ${v.arch || '?'}`));
+    meta.appendChild(makeEl('span', '', `📦 ${formatSize(d.size_bytes) || '?'}`));
+
+    const authorSpan = makeEl('span');
+    const authorUrl = safeHref(d.author_url, AUTHOR_HOSTS);
+    if (authorUrl) {
+      const a = makeEl('a', '', `👤 ${d.author || '?'}`);
+      a.href = authorUrl;
+      a.target = '_blank';
+      a.rel = 'nofollow noopener';
+      authorSpan.appendChild(a);
+    } else {
+      authorSpan.textContent = `👤 ${d.author || '?'}`;
+    }
+    meta.appendChild(authorSpan);
+    info.appendChild(meta);
+    card.appendChild(info);
+
+    const timer = makeEl('div', `card-timer ${timerCls}`);
+    if (countdown) {
+      timer.appendChild(makeEl('span', 'timer-countdown', countdown));
+      timer.appendChild(document.createElement('br'));
+      timer.appendChild(makeEl('span', 'timer-msk', 'до ' + formatMsk(d.valid_until)));
+      const help = makeEl('span', 'timer-help', '?');
+      help.dataset.tip = 'Время до конца действия ссылки';
+      timer.appendChild(help);
+    } else if (!noTimer) {
+      timer.textContent = 'истекла';
+    }
+    card.appendChild(timer);
+
+    const btn = makeEl('a', `btn btn-download ${noTimer ? 'expired' : cls}`);
+    btn.href = noTimer || !downloadHref ? '#' : downloadHref;
+    if (downloadHref && countdown) {
+      btn.target = '_blank';
+      btn.rel = 'noopener';
+      btn.addEventListener('click', () => ym(110712171, 'reachGoal', 'download'));
+    }
+    btn.textContent = noTimer ? 'Истёк срок' : (d.is_valid ? 'Скачать' : 'Недоступна');
+    card.appendChild(btn);
+
     container.appendChild(card);
   });
 
