@@ -1,5 +1,23 @@
 [
   {
+    "id": "6088438",
+    "title": "Нужен файл windows 11",
+    "question_url": "https://learn.microsoft.com/ru-ru/answers/questions/6088438",
+    "iso_url": "https://software.download.prss.microsoft.com/dbazure/Windows11_Client_x64_ru-ru_26300_9457.iso?t=25abe9e0-49ab-4085-bbc3-d16b3e79b423&P1=1796422773&P2=602&P3=2&P4=nKXN6621xoivWIlgZvfo12%2f9DxeTYDNZgMCPWxWiVF0tfTZgr0c5SJmtiBzQqvKcFa5rW2PcLwMHTw98XbyVjA1uONZPfxyd7rnYZhrmpq%2b%2f8vhHe4JzFj2S12AeXWtCLQLctThQBV%2bQgem%2f1xyaGpCVjFGGWuJscwodxAQj4LXyhAmFjf9xKqZITakvtLpM6YqnWRjHNj09eI%2bWGdtONWTP6VVsuEVfrc9y954Uf5XpMq2asgCvC8CHIQndTLpEl0MaUS5Oi2%2bC7hJbgqacI8RX4DOvaUZtxnSuKNTT8mfVAE%2btXgOYHQ70TXA9NIXAcLSMc8tON%2fVZdLsqWykJ5g%3d%3d",
+    "author": "Pavel Poddubny",
+    "author_url": "https://learn.microsoft.com/ru-ru/answers/a/13076946",
+    "version": {
+      "os": "win11",
+      "build": "26H2",
+      "lang": "Russian",
+      "arch": "x64"
+    },
+    "is_valid": true,
+    "size_bytes": 8748939264,
+    "checked_at": "2026-12-03T22:30:58Z",
+    "valid_until": "2026-12-04T22:19:33Z"
+  },
+  {
     "id": "",
     "title": "Ссылки от бота RuBeRoID",
     "question_url": "https://github.com/WestDvina/rufus-RuBeRoID/blob/main/iso_links.json",
@@ -14,7 +32,7 @@
     },
     "is_valid": true,
     "size_bytes": 8748939264,
-    "checked_at": "2026-12-03T22:01:11Z",
+    "checked_at": "2026-12-03T22:30:58Z",
     "valid_until": "2026-12-04T21:13:02Z"
   },
   {
@@ -32,7 +50,7 @@
     },
     "is_valid": true,
     "size_bytes": 5835063296,
-    "checked_at": "2026-12-03T22:01:11Z",
+    "checked_at": "2026-12-03T22:30:58Z",
     "valid_until": "2026-12-04T21:12:35Z"
   },
   {
@@ -50,7 +68,7 @@
     },
     "is_valid": true,
     "size_bytes": 4115910656,
-    "checked_at": "2026-12-03T22:01:11Z",
+    "checked_at": "2026-12-03T22:30:58Z",
     "valid_until": "2026-12-04T21:12:35Z"
   },
   {
@@ -68,7 +86,7 @@
     },
     "is_valid": true,
     "size_bytes": 5835063296,
-    "checked_at": "2026-12-03T22:01:11Z",
+    "checked_at": "2026-12-03T22:30:58Z",
     "valid_until": "2026-12-04T03:05:11Z"
   },
   {
@@ -86,7 +104,7 @@
     },
     "is_valid": true,
     "size_bytes": 4115910656,
-    "checked_at": "2026-12-03T22:01:11Z",
+    "checked_at": "2026-12-03T22:30:58Z",
     "valid_until": "2026-12-04T03:05:11Z"
   },
   {
@@ -104,7 +122,7 @@
     },
     "is_valid": true,
     "size_bytes": 8748939264,
-    "checked_at": "2026-12-03T22:01:11Z",
+    "checked_at": "2026-12-03T22:30:58Z",
     "valid_until": "2026-12-04T03:00:05Z"
   },
   {
@@ -120,9 +138,9 @@
       "lang": "Russian",
       "arch": "x64"
     },
-    "is_valid": true,
-    "size_bytes": 8748939264,
-    "checked_at": "2026-12-03T22:01:11Z",
+    "is_valid": false,
+    "size_bytes": 0,
+    "checked_at": "2026-12-03T22:30:58Z",
     "valid_until": "2026-12-03T21:11:21Z"
   },
   {
@@ -140,7 +158,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-03T22:01:11Z",
+    "checked_at": "2026-12-03T22:30:58Z",
     "valid_until": "2026-12-03T17:16:08Z"
   },
   {
@@ -158,7 +176,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-03T22:01:11Z",
+    "checked_at": "2026-12-03T22:30:58Z",
     "valid_until": "2026-12-03T17:16:07Z"
   },
   {
@@ -176,7 +194,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-03T22:01:11Z",
+    "checked_at": "2026-12-03T22:30:58Z",
     "valid_until": "2026-12-03T03:00:02Z"
   },
   {
@@ -194,7 +212,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-03T22:01:11Z",
+    "checked_at": "2026-12-03T22:30:58Z",
     "valid_until": "2026-12-02T21:13:14Z"
   },
   {
@@ -212,7 +230,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-03T22:01:11Z",
+    "checked_at": "2026-12-03T22:30:58Z",
     "valid_until": "2026-12-02T21:12:49Z"
   },
   {
@@ -230,7 +248,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-03T22:01:11Z",
+    "checked_at": "2026-12-03T22:30:58Z",
     "valid_until": "2026-12-02T21:12:49Z"
   },
   {
@@ -248,7 +266,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-03T22:01:11Z",
+    "checked_at": "2026-12-03T22:30:58Z",
     "valid_until": "2026-12-02T03:05:09Z"
   },
   {
@@ -266,7 +284,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-03T22:01:11Z",
+    "checked_at": "2026-12-03T22:30:58Z",
     "valid_until": "2026-12-02T03:05:09Z"
   },
   {
@@ -284,7 +302,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-03T22:01:11Z",
+    "checked_at": "2026-12-03T22:30:58Z",
     "valid_until": "2026-12-02T03:00:03Z"
   }
 ]
