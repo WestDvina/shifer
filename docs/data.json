@@ -14,7 +14,7 @@
     },
     "is_valid": true,
     "size_bytes": 8748939264,
-    "checked_at": "2026-12-20T03:01:08Z",
+    "checked_at": "2026-12-20T03:30:59Z",
     "valid_until": "2026-12-21T00:16:06Z"
   },
   {
@@ -32,7 +32,7 @@
     },
     "is_valid": true,
     "size_bytes": 4115910656,
-    "checked_at": "2026-12-20T03:01:08Z",
+    "checked_at": "2026-12-20T03:30:59Z",
     "valid_until": "2026-12-20T16:54:12Z"
   },
   {
@@ -50,7 +50,7 @@
     },
     "is_valid": true,
     "size_bytes": 5835063296,
-    "checked_at": "2026-12-20T03:01:08Z",
+    "checked_at": "2026-12-20T03:30:59Z",
     "valid_until": "2026-12-20T16:53:49Z"
   },
   {
@@ -68,7 +68,7 @@
     },
     "is_valid": true,
     "size_bytes": 8748939264,
-    "checked_at": "2026-12-20T03:01:08Z",
+    "checked_at": "2026-12-20T03:30:59Z",
     "valid_until": "2026-12-20T04:50:48Z"
   },
   {
@@ -86,7 +86,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-20T03:01:08Z",
+    "checked_at": "2026-12-20T03:30:59Z",
     "valid_until": "2026-12-19T19:46:07Z"
   },
   {
@@ -104,7 +104,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-20T03:01:08Z",
+    "checked_at": "2026-12-20T03:30:59Z",
     "valid_until": "2026-12-19T19:46:07Z"
   },
   {
@@ -122,7 +122,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-20T03:01:08Z",
+    "checked_at": "2026-12-20T03:30:59Z",
     "valid_until": "2026-12-19T12:16:05Z"
   },
   {
@@ -140,7 +140,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-20T03:01:08Z",
+    "checked_at": "2026-12-20T03:30:59Z",
     "valid_until": "2026-12-18T21:12:23Z"
   },
   {
@@ -158,7 +158,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-20T03:01:08Z",
+    "checked_at": "2026-12-20T03:30:59Z",
     "valid_until": "2026-12-18T21:12:23Z"
   },
   {
@@ -176,43 +176,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-20T03:01:08Z",
+    "checked_at": "2026-12-20T03:30:59Z",
     "valid_until": "2026-12-18T16:46:06Z"
-  },
-  {
-    "id": "",
-    "title": "Ссылки от бота RuBeRoID",
-    "question_url": "https://github.com/WestDvina/rufus-RuBeRoID/blob/main/iso_links.json",
-    "iso_url": "https://software.download.prss.microsoft.com/dbazure/Win10_22H2_Russian_x64v1.iso?t=2f7e56ff-0303-49c2-bf32-e0e3423b804c&P1=1797563109&P2=602&P3=2&P4=Q0Dz8nMzpBYrxjd%2fzoufoKZ%2fH5O%2fuZoFBV6fB2IhWGma6lLX0RWGDaOm9iphQ0cVmQNbLAxByciW%2fTRQ%2b7ev7u%2b8%2b%2fsXD6rpJgK5LILIWP2HRpFB8DhTDGdwxPwA4gMHVPjQyQ%2fWf1nVDecqCBrwHFNQ3m7bqSZcCy0uORKkGhKBoTKVEo2%2f46ms%2fuR1WeTs3SUurLMG%2fj%2fFXgSi013QcaxbYfvTy3Z41ChT5MEDp4whjtmi4XNGgDqtAD2nC0Lbg34Z73yPPVjv7Us3Tj%2fhOoJu0p0yV3c0SyavW8tW2kbsg8zLMrU84sEFrRinLQ5rWIbwKoTneHWE4%2b5I1d28Qw%3d%3d",
-    "author": "RuBeRoID",
-    "author_url": "https://github.com/WestDvina/rufus-RuBeRoID",
-    "version": {
-      "os": "win10",
-      "build": "22H2",
-      "lang": "Russian",
-      "arch": "x64"
-    },
-    "is_valid": false,
-    "size_bytes": 0,
-    "checked_at": "2026-12-20T03:01:08Z",
-    "valid_until": "2026-12-18T03:05:09Z"
-  },
-  {
-    "id": "",
-    "title": "Ссылки от бота RuBeRoID",
-    "question_url": "https://github.com/WestDvina/rufus-RuBeRoID/blob/main/iso_links.json",
-    "iso_url": "https://software.download.prss.microsoft.com/dbazure/Win10_22H2_Russian_x32v1.iso?t=2f7e56ff-0303-49c2-bf32-e0e3423b804c&P1=1797563109&P2=602&P3=2&P4=qBuGFWLy7UskvuBRoXIkewAkkgawRzVlzdB%2btvKpPUHf8GMbwHPrxY6xURcjPvmZpgpTW%2bke3BQGcAUUNyOWzERbNlK5w8sCe13XyhCq7Eq5mU2NqrgzuVQwhc8EZwz8LqLYzaP3LnZB7hflQ2rbtslJm1Avk2Nhetbl0pUDNzR0HZyLrmRr7gRyo%2f73tg1kSiK1NnHrmgJBu3tRsDT6z64jomzLcDBLk3IM8Z%2frqy4TMbgT4PYaPzIbq4FbaG%2b6Yy2C%2fWRUWj6C%2fSow8rvbut1glJSSxXYEUmAd%2fD7Kc9eU3Rm5oRMbByn73BmHkD36eaHFXYF%2b1tlyTJp1UV%2bYtA%3d%3d",
-    "author": "RuBeRoID",
-    "author_url": "https://github.com/WestDvina/rufus-RuBeRoID",
-    "version": {
-      "os": "win10",
-      "build": "22H2",
-      "lang": "Russian",
-      "arch": "x86"
-    },
-    "is_valid": false,
-    "size_bytes": 0,
-    "checked_at": "2026-12-20T03:01:08Z",
-    "valid_until": "2026-12-18T03:05:09Z"
   }
 ]
