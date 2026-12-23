@@ -14,7 +14,7 @@
     },
     "is_valid": true,
     "size_bytes": 8748939264,
-    "checked_at": "2026-12-23T00:01:26Z",
+    "checked_at": "2026-12-23T00:30:58Z",
     "valid_until": "2026-12-23T23:49:14Z"
   },
   {
@@ -32,7 +32,7 @@
     },
     "is_valid": true,
     "size_bytes": 5835063296,
-    "checked_at": "2026-12-23T00:01:26Z",
+    "checked_at": "2026-12-23T00:30:58Z",
     "valid_until": "2026-12-23T19:05:26Z"
   },
   {
@@ -50,7 +50,7 @@
     },
     "is_valid": true,
     "size_bytes": 8748939264,
-    "checked_at": "2026-12-23T00:01:26Z",
+    "checked_at": "2026-12-23T00:30:58Z",
     "valid_until": "2026-12-23T19:05:00Z"
   },
   {
@@ -68,7 +68,7 @@
     },
     "is_valid": true,
     "size_bytes": 4115910656,
-    "checked_at": "2026-12-23T00:01:26Z",
+    "checked_at": "2026-12-23T00:30:58Z",
     "valid_until": "2026-12-23T03:05:08Z"
   },
   {
@@ -86,7 +86,7 @@
     },
     "is_valid": true,
     "size_bytes": 5835063296,
-    "checked_at": "2026-12-23T00:01:26Z",
+    "checked_at": "2026-12-23T00:30:58Z",
     "valid_until": "2026-12-23T03:05:08Z"
   },
   {
@@ -104,7 +104,7 @@
     },
     "is_valid": true,
     "size_bytes": 8748939264,
-    "checked_at": "2026-12-23T00:01:26Z",
+    "checked_at": "2026-12-23T00:30:58Z",
     "valid_until": "2026-12-23T03:00:03Z"
   },
   {
@@ -120,9 +120,9 @@
       "lang": "Russian",
       "arch": "x86"
     },
-    "is_valid": true,
-    "size_bytes": 4115910656,
-    "checked_at": "2026-12-23T00:01:26Z",
+    "is_valid": false,
+    "size_bytes": 0,
+    "checked_at": "2026-12-23T00:30:58Z",
     "valid_until": "2026-12-22T23:16:07Z"
   },
   {
@@ -140,7 +140,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-23T00:01:26Z",
+    "checked_at": "2026-12-23T00:30:58Z",
     "valid_until": "2026-12-22T21:01:16Z"
   },
   {
@@ -158,7 +158,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-23T00:01:26Z",
+    "checked_at": "2026-12-23T00:30:58Z",
     "valid_until": "2026-12-22T21:00:51Z"
   },
   {
@@ -176,7 +176,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-23T00:01:26Z",
+    "checked_at": "2026-12-23T00:30:58Z",
     "valid_until": "2026-12-22T03:05:09Z"
   },
   {
@@ -194,7 +194,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-23T00:01:26Z",
+    "checked_at": "2026-12-23T00:30:58Z",
     "valid_until": "2026-12-22T03:05:09Z"
   },
   {
@@ -212,7 +212,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-23T00:01:26Z",
+    "checked_at": "2026-12-23T00:30:58Z",
     "valid_until": "2026-12-22T03:00:04Z"
   },
   {
@@ -230,7 +230,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-23T00:01:26Z",
+    "checked_at": "2026-12-23T00:30:58Z",
     "valid_until": "2026-12-21T22:55:08Z"
   },
   {
@@ -248,25 +248,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-23T00:01:26Z",
+    "checked_at": "2026-12-23T00:30:58Z",
     "valid_until": "2026-12-21T22:55:08Z"
-  },
-  {
-    "id": "",
-    "title": "Ссылки от бота RuBeRoID",
-    "question_url": "https://github.com/WestDvina/rufus-RuBeRoID/blob/main/iso_links.json",
-    "iso_url": "https://software.download.prss.microsoft.com/dbazure/Windows11_Client_x64_ru-ru_26300_9457.iso?t=a0731ddd-2fec-4fd3-95c8-c7b26e9e9c41&P1=1797812166&P2=602&P3=2&P4=Pca9zqzQWtztmoczOUnrXFX5ZAl4gNlVxd%2bRH75%2f%2bI1jSsl%2fCXHJKXB8AWUekJ%2baxljD%2bbreUBoCya3Eh%2bQbMMZSJYVPl4bhUyX870Bos9quuu5sxqnAZSHRxYgqquV%2bPBC1HoQzF14IIYJt%2fTP1klGYmKIgv2PDtRdlktiVxfn4XjmmMS%2fq%2bIsbauWoQlGYq37gqkqxqroNlSVhwjSgU5IC6K0u%2f9K9HlnsPAma38eziAQ%2fgVOJnhqrRtDnjI6wdAosa5KXc1IgAL6Qz1AO5sfJacUrW9SWouwJXdVa9qa4NMtcoV1yTaflyUnELDPO4xlFD4ogTtqmryc7n%2b6bHw%3d%3d",
-    "author": "RuBeRoID",
-    "author_url": "https://github.com/WestDvina/rufus-RuBeRoID",
-    "version": {
-      "os": "win11",
-      "build": "26H2",
-      "lang": "Russian",
-      "arch": "x64"
-    },
-    "is_valid": false,
-    "size_bytes": 0,
-    "checked_at": "2026-12-23T00:01:26Z",
-    "valid_until": "2026-12-21T00:16:06Z"
   }
 ]
