@@ -3,6 +3,42 @@
     "id": "",
     "title": "Ссылки от бота RuBeRoID",
     "question_url": "https://github.com/WestDvina/rufus-RuBeRoID/blob/main/iso_links.json",
+    "iso_url": "https://software.download.prss.microsoft.com/dbazure/Win10_22H2_Russian_x64v1.iso?t=966dcb7f-d5b7-4d70-b3ed-11f97588ffa8&P1=1798233021&P2=602&P3=2&P4=htvdmYuTauLY%2fb5njpCpKAE2quqUs7o41Ou08h6HF9aABMiGydxZttKeg2OKKSOgg16CO3s6ifJtaOfwJT7MsK7I5oH9I8v%2bJ%2f74BPhnVTm0EzaA5mwF%2bPlAZq28cOx7Xwir%2fNngLCJPt01efRR8GUhniCmFAkf4B95BLogGMEcaSAIBcuQ5Vqf423q0pGRtqpHQ1ym3NC0GCZgQjrFvTh0lCywczB331pG3kqyJDJIvrg4v7MgZ9EgjKZQkTTr6Vf%2b%2fyVOk%2bNgmARoVh%2f6XeVJ4S%2fQzqXF7uFjDA6RhQOY%2bYQ0xH5DM2c2s5fYIi7Zc%2bgj7k5adkFjIfKlpSpzBQw%3d%3d",
+    "author": "RuBeRoID",
+    "author_url": "https://github.com/WestDvina/rufus-RuBeRoID",
+    "version": {
+      "os": "win10",
+      "build": "22H2",
+      "lang": "Russian",
+      "arch": "x64"
+    },
+    "is_valid": true,
+    "size_bytes": 5835063296,
+    "checked_at": "2026-12-24T21:31:06Z",
+    "valid_until": "2026-12-25T21:10:21Z"
+  },
+  {
+    "id": "",
+    "title": "Ссылки от бота RuBeRoID",
+    "question_url": "https://github.com/WestDvina/rufus-RuBeRoID/blob/main/iso_links.json",
+    "iso_url": "https://software.download.prss.microsoft.com/dbazure/Win10_22H2_Russian_x32v1.iso?t=966dcb7f-d5b7-4d70-b3ed-11f97588ffa8&P1=1798233021&P2=602&P3=2&P4=OZ%2f75k%2bermTRhEHqjL%2bwuHoN28Z8tCzmOr8EZ6FYotk4Xj8q5MDhV6l6%2bvs0%2fV8ldpJHYKKa6t7p4uvHx8kBGxb96cEaw0KBDaQg2nDtDgd9ZIItayAATMumrOko1OddRlFZbzvEjVjYL%2f17aEUaHDpRMG6pPdZq3HFsiVEQn9wBlLyynpo2V3uPybr%2bV9v3Lt0KTCCmgEfa1lT78ZWSn2DtxkAavuUd5kyxNjpauUNnxalfpd7bTShF%2bezqw%2fBPLdVU%2ff0EuagChGAxvOjSrzBWY%2fvqafP90S%2bwA5HcNpGEfiSMzYicGFVKeoxJstxtMnNm%2fa3VpJuVLAbI5HjrRQ%3d%3d",
+    "author": "RuBeRoID",
+    "author_url": "https://github.com/WestDvina/rufus-RuBeRoID",
+    "version": {
+      "os": "win10",
+      "build": "22H2",
+      "lang": "Russian",
+      "arch": "x86"
+    },
+    "is_valid": true,
+    "size_bytes": 4115910656,
+    "checked_at": "2026-12-24T21:31:06Z",
+    "valid_until": "2026-12-25T21:10:21Z"
+  },
+  {
+    "id": "",
+    "title": "Ссылки от бота RuBeRoID",
+    "question_url": "https://github.com/WestDvina/rufus-RuBeRoID/blob/main/iso_links.json",
     "iso_url": "https://software.download.prss.microsoft.com/dbazure/Win10_22H2_Russian_x64v1.iso?t=3ad1d8d2-744d-4e88-8584-23793be4fc54&P1=1798167908&P2=602&P3=2&P4=xKiEtw5MIr%2b4%2fKM5C88V7%2bJxlaaTkJQo3C%2bze31wg7EThj%2f23Hr2rqPOvgEDGBXL0V3D0R5R3pIny0aO3UfxwvUaE7O%2bLftqQ6bgarYyLdOhbddybJLZfu7ron5LzDa4RxIOfI6sRS%2fpoQkfyP4dSEpLl30zsYYIFUKp1xfJFllTR0CfEIeBLouZaDMxzbM2tglCiaNKGNiqjcyQ5i11RSt8v6WLEc04SzPaOlW%2fEu1cSJTmKHY6wub5LtR1QsAHA8VFtpjt6E1SDZnrdmPlGtXKXuzmZTd1CF0c740V3dsNGB42zHmveVd9PENHB3Jy1s8QSXl9fMJPK0IJP01psg%3d%3d",
     "author": "RuBeRoID",
     "author_url": "https://github.com/WestDvina/rufus-RuBeRoID",
@@ -14,7 +50,7 @@
     },
     "is_valid": true,
     "size_bytes": 5835063296,
-    "checked_at": "2026-12-24T21:01:10Z",
+    "checked_at": "2026-12-24T21:31:06Z",
     "valid_until": "2026-12-25T03:05:08Z"
   },
   {
@@ -32,7 +68,7 @@
     },
     "is_valid": true,
     "size_bytes": 4115910656,
-    "checked_at": "2026-12-24T21:01:10Z",
+    "checked_at": "2026-12-24T21:31:06Z",
     "valid_until": "2026-12-25T03:05:08Z"
   },
   {
@@ -50,7 +86,7 @@
     },
     "is_valid": true,
     "size_bytes": 8748939264,
-    "checked_at": "2026-12-24T21:01:10Z",
+    "checked_at": "2026-12-24T21:31:06Z",
     "valid_until": "2026-12-25T03:00:02Z"
   },
   {
@@ -68,7 +104,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-24T21:01:10Z",
+    "checked_at": "2026-12-24T21:31:06Z",
     "valid_until": "2026-12-24T19:16:06Z"
   },
   {
@@ -86,7 +122,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-24T21:01:10Z",
+    "checked_at": "2026-12-24T21:31:06Z",
     "valid_until": "2026-12-24T19:16:06Z"
   },
   {
@@ -104,7 +140,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-24T21:01:10Z",
+    "checked_at": "2026-12-24T21:31:06Z",
     "valid_until": "2026-12-24T18:56:04Z"
   },
   {
@@ -122,7 +158,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-24T21:01:10Z",
+    "checked_at": "2026-12-24T21:31:06Z",
     "valid_until": "2026-12-24T03:05:10Z"
   },
   {
@@ -140,7 +176,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-24T21:01:10Z",
+    "checked_at": "2026-12-24T21:31:06Z",
     "valid_until": "2026-12-24T01:46:06Z"
   },
   {
@@ -158,7 +194,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-24T21:01:10Z",
+    "checked_at": "2026-12-24T21:31:06Z",
     "valid_until": "2026-12-23T23:49:14Z"
   },
   {
@@ -176,7 +212,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-24T21:01:10Z",
+    "checked_at": "2026-12-24T21:31:06Z",
     "valid_until": "2026-12-23T19:05:26Z"
   },
   {
@@ -194,7 +230,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-24T21:01:10Z",
+    "checked_at": "2026-12-24T21:31:06Z",
     "valid_until": "2026-12-23T19:05:00Z"
   },
   {
@@ -212,7 +248,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-24T21:01:10Z",
+    "checked_at": "2026-12-24T21:31:06Z",
     "valid_until": "2026-12-23T03:05:08Z"
   },
   {
@@ -230,7 +266,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-24T21:01:10Z",
+    "checked_at": "2026-12-24T21:31:06Z",
     "valid_until": "2026-12-23T03:05:08Z"
   },
   {
@@ -248,7 +284,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-24T21:01:10Z",
+    "checked_at": "2026-12-24T21:31:06Z",
     "valid_until": "2026-12-23T03:00:03Z"
   },
   {
@@ -266,25 +302,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-24T21:01:10Z",
+    "checked_at": "2026-12-24T21:31:06Z",
     "valid_until": "2026-12-22T23:16:07Z"
-  },
-  {
-    "id": "",
-    "title": "Ссылки от бота RuBeRoID",
-    "question_url": "https://github.com/WestDvina/rufus-RuBeRoID/blob/main/iso_links.json",
-    "iso_url": "https://software.download.prss.microsoft.com/dbazure/Win10_22H2_Russian_x64v1.iso?t=32780271-d167-4764-a5ab-d0c4254d48c9&P1=1797973276&P2=602&P3=2&P4=q%2bvb3JB%2bjDSwIb%2fp23CqyTopHsCcAAbZQnUV5%2bUMpf9JVS2evfyI7mvM8HZh5YX%2fzR3%2fI5Bi1EjOPf0hptnzxVnmuOdQ79XY%2bz18iKlGzL6H0WxnNq%2boxqDa%2fI0K9xXmXxENpELBhLLiHUtF0AIvNNolT4dHh70H%2bAfOWw0IcKr%2blFYCIqbsbniOESdIQzbJK2BXM6mdVuP7blMEiTT6Q3cSISG%2b6g8oyQscA2PK8I1lfYW43crI2VSeJkm4lze5jC429kbS0YL5ir2%2bShoVmx0VjRdEUQMrJcOjVitjzIXMomUwdQngjhYC1c8xyYuImcutldURbutyaO0gJAC7ag%3d%3d",
-    "author": "RuBeRoID",
-    "author_url": "https://github.com/WestDvina/rufus-RuBeRoID",
-    "version": {
-      "os": "win10",
-      "build": "22H2",
-      "lang": "Russian",
-      "arch": "x64"
-    },
-    "is_valid": false,
-    "size_bytes": 0,
-    "checked_at": "2026-12-24T21:01:10Z",
-    "valid_until": "2026-12-22T21:01:16Z"
   }
 ]
