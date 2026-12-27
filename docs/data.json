@@ -14,7 +14,7 @@
     },
     "is_valid": true,
     "size_bytes": 5835063296,
-    "checked_at": "2026-12-27T23:01:14Z",
+    "checked_at": "2026-12-27T23:30:59Z",
     "valid_until": "2026-12-28T17:58:37Z"
   },
   {
@@ -32,7 +32,7 @@
     },
     "is_valid": true,
     "size_bytes": 8748939264,
-    "checked_at": "2026-12-27T23:01:14Z",
+    "checked_at": "2026-12-27T23:30:59Z",
     "valid_until": "2026-12-28T17:58:12Z"
   },
   {
@@ -50,26 +50,8 @@
     },
     "is_valid": true,
     "size_bytes": 8748939264,
-    "checked_at": "2026-12-27T23:01:14Z",
+    "checked_at": "2026-12-27T23:30:59Z",
     "valid_until": "2026-12-28T01:46:06Z"
-  },
-  {
-    "id": "",
-    "title": "Ссылки от бота RuBeRoID",
-    "question_url": "https://github.com/WestDvina/rufus-RuBeRoID/blob/main/iso_links.json",
-    "iso_url": "https://software.download.prss.microsoft.com/dbazure/Win10_22H2_Russian_x32v1.iso?t=6f80a105-8dde-4782-a15d-36e36e741087&P1=1798413366&P2=602&P3=2&P4=mAlEU4GrPz8qDYueBvxwjNw%2bhGJzioc3utYNUvGdijjapZ7YPMWfoSDXCP8OMT%2fFTlDHamCQmBWN8dBDgLDKiSgFvBR23lji0gOO1gKWJDk5x%2fAg0%2bx97%2bI6%2fVvD63WEkrh%2b9Et6otddCz7u98kXkSbwxE6nGEqdlHzLRidsE%2blmTwjfPHTnZpfmjF58Bu4iqz88UvPh0c3cckab8CXiNzBNFM82AVCKsPc491l0UzlSbL9nuQ1hyb3BbXif0kPg4V0Byajecsqa4EH%2bes7eV3mtzOP5dAURXCLKRKkY2NZTyxZ4OxqVCcGBcUBQdv%2fosaiajLEbYAGyQ1nUbaJHnA%3d%3d",
-    "author": "RuBeRoID",
-    "author_url": "https://github.com/WestDvina/rufus-RuBeRoID",
-    "version": {
-      "os": "win10",
-      "build": "22H2",
-      "lang": "Russian",
-      "arch": "x86"
-    },
-    "is_valid": true,
-    "size_bytes": 4115910656,
-    "checked_at": "2026-12-27T23:01:14Z",
-    "valid_until": "2026-12-27T23:16:06Z"
   },
   {
     "id": "",
@@ -86,7 +68,25 @@
     },
     "is_valid": true,
     "size_bytes": 5835063296,
-    "checked_at": "2026-12-27T23:01:14Z",
+    "checked_at": "2026-12-27T23:30:59Z",
+    "valid_until": "2026-12-27T23:16:06Z"
+  },
+  {
+    "id": "",
+    "title": "Ссылки от бота RuBeRoID",
+    "question_url": "https://github.com/WestDvina/rufus-RuBeRoID/blob/main/iso_links.json",
+    "iso_url": "https://software.download.prss.microsoft.com/dbazure/Win10_22H2_Russian_x32v1.iso?t=6f80a105-8dde-4782-a15d-36e36e741087&P1=1798413366&P2=602&P3=2&P4=mAlEU4GrPz8qDYueBvxwjNw%2bhGJzioc3utYNUvGdijjapZ7YPMWfoSDXCP8OMT%2fFTlDHamCQmBWN8dBDgLDKiSgFvBR23lji0gOO1gKWJDk5x%2fAg0%2bx97%2bI6%2fVvD63WEkrh%2b9Et6otddCz7u98kXkSbwxE6nGEqdlHzLRidsE%2blmTwjfPHTnZpfmjF58Bu4iqz88UvPh0c3cckab8CXiNzBNFM82AVCKsPc491l0UzlSbL9nuQ1hyb3BbXif0kPg4V0Byajecsqa4EH%2bes7eV3mtzOP5dAURXCLKRKkY2NZTyxZ4OxqVCcGBcUBQdv%2fosaiajLEbYAGyQ1nUbaJHnA%3d%3d",
+    "author": "RuBeRoID",
+    "author_url": "https://github.com/WestDvina/rufus-RuBeRoID",
+    "version": {
+      "os": "win10",
+      "build": "22H2",
+      "lang": "Russian",
+      "arch": "x86"
+    },
+    "is_valid": false,
+    "size_bytes": 0,
+    "checked_at": "2026-12-27T23:30:59Z",
     "valid_until": "2026-12-27T23:16:06Z"
   },
   {
@@ -104,7 +104,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-27T23:01:14Z",
+    "checked_at": "2026-12-27T23:30:59Z",
     "valid_until": "2026-12-27T03:00:03Z"
   },
   {
@@ -122,7 +122,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-27T23:01:14Z",
+    "checked_at": "2026-12-27T23:30:59Z",
     "valid_until": "2026-12-27T02:46:05Z"
   },
   {
@@ -140,7 +140,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-27T23:01:14Z",
+    "checked_at": "2026-12-27T23:30:59Z",
     "valid_until": "2026-12-27T02:46:05Z"
   },
   {
@@ -158,7 +158,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-27T23:01:14Z",
+    "checked_at": "2026-12-27T23:30:59Z",
     "valid_until": "2026-12-27T00:16:31Z"
   },
   {
@@ -176,7 +176,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-27T23:01:14Z",
+    "checked_at": "2026-12-27T23:30:59Z",
     "valid_until": "2026-12-26T04:47:55Z"
   },
   {
@@ -194,7 +194,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-27T23:01:14Z",
+    "checked_at": "2026-12-27T23:30:59Z",
     "valid_until": "2026-12-26T04:47:55Z"
   },
   {
@@ -212,7 +212,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-27T23:01:14Z",
+    "checked_at": "2026-12-27T23:30:59Z",
     "valid_until": "2026-12-26T04:47:15Z"
   }
 ]
