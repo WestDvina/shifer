@@ -3,6 +3,24 @@
     "id": "",
     "title": "Ссылки от бота RuBeRoID",
     "question_url": "https://github.com/WestDvina/rufus-RuBeRoID/blob/main/iso_links.json",
+    "iso_url": "https://software.download.prss.microsoft.com/dbazure/Windows11_Client_x64_ru-ru_26300_9457.iso?t=9d234022-5ada-4943-bea1-c9e8ee185191&P1=1798744861&P2=602&P3=2&P4=wcWsJZHSQR7fTQekWX2fFlFC6L52w30wUHDG%2b9jlV3RxYKGm8ts%2fpR4VTz%2bucFymxcX2Ixoh8MdOUqi6BFnYimzsY1vuZu%2f1oBeti9V0nKndne7%2ftxxuu3JsyGtxxySbdr%2bjLQYAxeE79%2fCneqGM0E%2fuoI9PHv9EIsWhfxIX%2fe%2bMzlQh7mvNE%2bhFbmphxFy2KaZtWhDxkiODNsMBI6hsGR8hLyNH7bQ75SsI9iQhSiMH2ZKiiudqdcmHbFYJ1HcNUlczOMNW5N9xSk0GfUqmt0M2kgwQzElmYQuXUM%2fKaMK6fvdwiXDBMlPuoYkDL9tX33z%2fvelbyi4thf1kxEJAUQ%3d%3d",
+    "author": "RuBeRoID",
+    "author_url": "https://github.com/WestDvina/rufus-RuBeRoID",
+    "version": {
+      "os": "win11",
+      "build": "26H2",
+      "lang": "Russian",
+      "arch": "x64"
+    },
+    "is_valid": true,
+    "size_bytes": 8748939264,
+    "checked_at": "2026-12-30T19:31:00Z",
+    "valid_until": "2026-12-31T19:21:01Z"
+  },
+  {
+    "id": "",
+    "title": "Ссылки от бота RuBeRoID",
+    "question_url": "https://github.com/WestDvina/rufus-RuBeRoID/blob/main/iso_links.json",
     "iso_url": "https://software.download.prss.microsoft.com/dbazure/Win10_22H2_Russian_x64v1.iso?t=7953e2fa-f595-45b6-96a1-bb0ebdde136d&P1=1798686311&P2=602&P3=2&P4=O2G6ZzHMCevnpeJnsXjOG3sk4QsU4Igjciy3wpXRpHdWBjXfteu49oltnx51Ut01SE3Q6X7BQ1BXH83FaTjUI8YUp%2bg9yg5rEdaCDV1VNBfeHVtXX0o5D880h97BhmiuW9GTzkttnyTkSAVOI2d48X%2bIrot2uYJ6bGIs1KwRZsCXHrPe3kiSpl5fTNn9LW1CPUm0jcaKwlntfuZyPnDtYP7LNIM%2fc91YNS3KEBDpdei%2bphWIxnIvaR7LH42QGs6lwLx6HKFkBrGVsKhnoJlYtk7xOk3zeCsTOxkzf5ovsx6puPDbl5oi7KwNUohK5f9vBljAWhTQyuQl5pEAqxlNgQ%3d%3d",
     "author": "RuBeRoID",
     "author_url": "https://github.com/WestDvina/rufus-RuBeRoID",
@@ -14,7 +32,7 @@
     },
     "is_valid": true,
     "size_bytes": 5835063296,
-    "checked_at": "2026-12-30T19:01:12Z",
+    "checked_at": "2026-12-30T19:31:00Z",
     "valid_until": "2026-12-31T03:05:11Z"
   },
   {
@@ -32,7 +50,7 @@
     },
     "is_valid": true,
     "size_bytes": 4115910656,
-    "checked_at": "2026-12-30T19:01:12Z",
+    "checked_at": "2026-12-30T19:31:00Z",
     "valid_until": "2026-12-31T03:05:11Z"
   },
   {
@@ -50,26 +68,8 @@
     },
     "is_valid": true,
     "size_bytes": 8748939264,
-    "checked_at": "2026-12-30T19:01:12Z",
+    "checked_at": "2026-12-30T19:31:00Z",
     "valid_until": "2026-12-31T03:00:05Z"
-  },
-  {
-    "id": "6114907",
-    "title": "Windows 11 скачивание",
-    "question_url": "https://learn.microsoft.com/ru-ru/answers/questions/6114907",
-    "iso_url": "https://software.download.prss.microsoft.com/dbazure/Windows11_Client_x64_ru-ru_26300_9457.iso?t=6c1ebd87-f39c-4d24-ad73-bc1133d2aba6&P1=1798657278&P2=602&P3=2&P4=clpwjyLIgHpVtNI20V%2f5lKvR%2f%2bX4yHVWo56JZTTaGm3RI%2fZfgld%2bTYig5HlfYIPkrpSr1rOO2vjPvATkz5sGS9eXzHd0YAb8XUviTTfO80FEEab7fVADxdrpO%2bE%2fdZtz6%2f5PGGi2q143cGcd37y8Hw2GvuqaXDxOxSsaTDFmp%2fuFjtKFkG3IWoIKA4fscttUK1V3MtsV7%2fi41sgdoHO6wNC3iJS949%2fC6I2DPUi5PgjNvHl5G43WFdGrBw4gngR2vzbRXGKfL4io5R4G4YJEFA%2biZQ%2bYEwbXKQ%2fH%2bByDSPyrmCuJi1TWcL3hlzMeh9LxWm5nIP6AsHrGKnud1mD6Aw%3d%3d",
-    "author": "Pavel Poddubny",
-    "author_url": "https://learn.microsoft.com/ru-ru/answers/a/13113413",
-    "version": {
-      "os": "win11",
-      "build": "26H2",
-      "lang": "Russian",
-      "arch": "x64"
-    },
-    "is_valid": true,
-    "size_bytes": 8748939264,
-    "checked_at": "2026-12-30T19:01:12Z",
-    "valid_until": "2026-12-30T19:01:18Z"
   },
   {
     "id": "",
@@ -86,7 +86,7 @@
     },
     "is_valid": true,
     "size_bytes": 5835063296,
-    "checked_at": "2026-12-30T19:01:12Z",
+    "checked_at": "2026-12-30T19:31:00Z",
     "valid_until": "2026-12-30T18:46:07Z"
   },
   {
@@ -104,8 +104,26 @@
     },
     "is_valid": true,
     "size_bytes": 4115910656,
-    "checked_at": "2026-12-30T19:01:12Z",
+    "checked_at": "2026-12-30T19:31:00Z",
     "valid_until": "2026-12-30T18:46:07Z"
+  },
+  {
+    "id": "6114907",
+    "title": "Windows 11 скачивание",
+    "question_url": "https://learn.microsoft.com/ru-ru/answers/questions/6114907",
+    "iso_url": "https://software.download.prss.microsoft.com/dbazure/Windows11_Client_x64_ru-ru_26300_9457.iso?t=6c1ebd87-f39c-4d24-ad73-bc1133d2aba6&P1=1798657278&P2=602&P3=2&P4=clpwjyLIgHpVtNI20V%2f5lKvR%2f%2bX4yHVWo56JZTTaGm3RI%2fZfgld%2bTYig5HlfYIPkrpSr1rOO2vjPvATkz5sGS9eXzHd0YAb8XUviTTfO80FEEab7fVADxdrpO%2bE%2fdZtz6%2f5PGGi2q143cGcd37y8Hw2GvuqaXDxOxSsaTDFmp%2fuFjtKFkG3IWoIKA4fscttUK1V3MtsV7%2fi41sgdoHO6wNC3iJS949%2fC6I2DPUi5PgjNvHl5G43WFdGrBw4gngR2vzbRXGKfL4io5R4G4YJEFA%2biZQ%2bYEwbXKQ%2fH%2bByDSPyrmCuJi1TWcL3hlzMeh9LxWm5nIP6AsHrGKnud1mD6Aw%3d%3d",
+    "author": "Pavel Poddubny",
+    "author_url": "https://learn.microsoft.com/ru-ru/answers/a/13113413",
+    "version": {
+      "os": "win11",
+      "build": "26H2",
+      "lang": "Russian",
+      "arch": "x64"
+    },
+    "is_valid": false,
+    "size_bytes": 0,
+    "checked_at": "2026-12-30T19:31:00Z",
+    "valid_until": "2026-12-30T19:01:18Z"
   },
   {
     "id": "",
@@ -122,7 +140,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-30T19:01:12Z",
+    "checked_at": "2026-12-30T19:31:00Z",
     "valid_until": "2026-12-30T06:52:39Z"
   },
   {
@@ -140,7 +158,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-30T19:01:12Z",
+    "checked_at": "2026-12-30T19:31:00Z",
     "valid_until": "2026-12-29T23:16:09Z"
   },
   {
@@ -158,7 +176,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-30T19:01:12Z",
+    "checked_at": "2026-12-30T19:31:00Z",
     "valid_until": "2026-12-29T23:16:09Z"
   },
   {
@@ -176,7 +194,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-30T19:01:12Z",
+    "checked_at": "2026-12-30T19:31:00Z",
     "valid_until": "2026-12-29T13:16:31Z"
   },
   {
@@ -194,7 +212,7 @@
     },
     "is_valid": false,
     "size_bytes": 0,
-    "checked_at": "2026-12-30T19:01:12Z",
+    "checked_at": "2026-12-30T19:31:00Z",
     "valid_until": "2026-12-29T01:16:04Z"
   }
 ]
